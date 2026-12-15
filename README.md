@@ -135,9 +135,9 @@ flowchart LR
 
 | Período | Experiencia |
 |:---:|:---|
-| 2026 – actualidad | 💼 **Ayudante de Gestión TI** · GTSI – ESPOL |
-| 2025 – 2026 | 🏅 **Data-Driven Decisions Specialist** · Coding Bootcamps ESPOL |
-| 2024 – 2028 | 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL |
+| 2026&nbsp;–&nbsp;hoy | 💼 **Ayudante de Gestión TI** · GTSI – ESPOL |
+| 2025&nbsp;–&nbsp;2026 | 🏅 **Data-Driven Decisions Specialist** · Coding Bootcamps ESPOL |
+| 2024&nbsp;–&nbsp;2028 | 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL |
 | 2024 | 📦 **Auxiliar de Almacén y Logística** · MAVIJU |
 | 2024 | 🖥️ **Administración y Soporte Informático** · Cyber Monday |
 
