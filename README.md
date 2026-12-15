@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Frank%20Piguabe&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ciencia%20de%20Datos%20%26%20IA%20%7C%20ESPOL&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Frank%20Piguabe&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Ciencia%20de%20Datos%20e%20IA%20-%20ESPOL&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Frank&top=shortFlat&facialHairProbability=0&accessoriesProbability=0&skinColor=d08b5b&clothing=hoodie&clothesColor=262e33&mouth=smile&eyes=happy&eyebrows=defaultNatural&hairColor=2c1b18&backgroundColor=b6e3f4&radius=50" width="150" alt="Avatar de Frank"/>
 
