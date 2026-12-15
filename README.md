@@ -96,50 +96,24 @@ flowchart LR
 
 ---
 
-## 📚 Lo que ya domino en ESPOL
+## 💡 Áreas en las que me desenvuelvo
 
-<details>
-<summary><b>💻 Programación y Software</b> (clic para ver)</summary>
-
-- Fundamentos de Programación · Programación Orientada a Objetos (Java)
-- Estructuras de Datos · Análisis de Algoritmos
-- Desarrollo de Aplicaciones Web y Móviles · Ingeniería de Software I
-- Interacción Humano-Computador (UX/UI)
-
-</details>
-
-<details>
-<summary><b>🗄️ Datos e Inteligencia Artificial</b> (clic para ver)</summary>
-
-- Sistemas de Bases de Datos
-- Fundamentos de Ciencia de Datos e IA
-- Machine Learning · Inteligencia Artificial
-- Algoritmos de Optimización
-- Visualización de Información · Datos y Pronósticos
-- Ética en Ciencia de Datos y Sistemas Inteligentes
-
-</details>
-
-<details>
-<summary><b>📐 Matemáticas y Estadística</b> (clic para ver)</summary>
-
-- Cálculo de una Variable · Cálculo Vectorial · Álgebra Lineal
-- Estadística I y II
-- Análisis y Resolución de Problemas
-
-</details>
+- 📊 **Análisis de datos y Business Intelligence:** dashboards, KPIs y reportes para la toma de decisiones
+- 🤖 **Machine Learning e Inteligencia Artificial:** modelos predictivos y de clasificación
+- 🗄️ **Bases de datos:** diseño, consultas y gestión de información
+- 💻 **Desarrollo de software:** aplicaciones web y móviles, programación orientada a objetos
+- ⚙️ **Automatización de procesos:** flujos con n8n y APIs con FastAPI
+- 📐 **Estadística y optimización** aplicadas a problemas reales
 
 ---
 
 ## 🗺️ Mi recorrido
 
-| Período | Experiencia |
-|:---:|:---|
-| 2026&nbsp;–&nbsp;hoy | 💼 **Ayudante de Gestión TI** · GTSI – ESPOL |
-| 2025&nbsp;–&nbsp;2026 | 🏅 **Data-Driven Decisions Specialist** · Coding Bootcamps ESPOL |
-| 2024&nbsp;–&nbsp;2028 | 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL |
-| 2024 | 📦 **Auxiliar de Almacén y Logística** · MAVIJU |
-| 2024 | 🖥️ **Administración y Soporte Informático** · Cyber Monday |
+- 💼 **Ayudante de Gestión TI** · GTSI – ESPOL · *2026 – hoy*
+- 🏅 **Data-Driven Decisions Specialist** · Coding Bootcamps ESPOL · *2025 – 2026*
+- 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL · *2024 – 2028*
+- 📦 **Auxiliar de Almacén y Logística** · MAVIJU · *2024*
+- 🖥️ **Administración y Soporte Informático** · Cyber Monday · *2024*
 
 ---
 
@@ -150,17 +124,6 @@ flowchart LR
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,pytorch,tensorflow&theme=dark" />
 
 </div>
-
-| | Área | ¿De qué se trata? |
-|:---:|---|---|
-| ☁️ | **Sistemas distribuidos y computación en la nube** | Desplegar aplicaciones y datos en la nube con AWS |
-| 🧠 | **Deep Learning** | Redes neuronales para imágenes, texto y más |
-| 💬 | **Procesamiento de Lenguaje Natural** | Enseñar a las máquinas a entender el lenguaje humano |
-| ⚙️ | **Sistemas de Machine Learning** | Llevar modelos de ML a producción (MLOps) |
-| 🗄️ | **Bases de datos avanzadas** | Bases de datos a gran escala y NoSQL |
-| 🔐 | **Seguridad de la información** | Proteger datos y sistemas |
-| 📈 | **Estrategia de datos** | Usar los datos como ventaja para la empresa |
-| 🏠 | **Ambientes inteligentes** | IoT y espacios conectados |
 
 ---
 
@@ -173,17 +136,6 @@ flowchart LR
 **🔧 En construcción...**
 *Pronto subiré mis proyectos de análisis de datos, dashboards en Power BI, machine learning y automatización.*
 
-</div>
-
----
-
-## 📊 Estadísticas en GitHub
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Frannk777&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frannk777&layout=compact&theme=tokyonight&hide_border=true" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=Frannk777&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
