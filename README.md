@@ -21,12 +21,11 @@
 <tr>
 <td width="60%" valign="top">
 
-- 🎓 Estudiante de **Ingeniería en Ciencia de Datos e Inteligencia Artificial** en **ESPOL** (promoción 2028)
+- 🎓 Estudiante de **Ingeniería en Ciencia de Datos e Inteligencia Artificial** en **ESPOL**
 - 🏅 Graduado del programa **Data-Driven Decisions Specialist** de *Coding Bootcamps ESPOL*
 - 💼 **Ayudante de Gestión TI** en GTSI – ESPOL
 - 🧑‍🏫 Mentor de grupos de proyectos estudiantiles
-- 📍 Guayaquil, Ecuador 🇪🇨
-- 🗣️ Español nativo · Inglés B1/B2
+- 🗣️ Español nativo · Inglés B1
 - ⚡ Dato curioso: antes de los datos trabajé en **logística e inventarios**, así que entiendo de dónde salen los números 📦
 
 </td>
@@ -111,7 +110,7 @@ flowchart LR
 
 - 💼 **Ayudante de Gestión TI** · GTSI – ESPOL · *2026 – hoy*
 - 🏅 **Data-Driven Decisions Specialist** · Coding Bootcamps ESPOL · *2025 – 2026*
-- 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL · *2024 – 2028*
+- 🎓 **Ingeniería en Ciencia de Datos e IA** · ESPOL · *2024 – hoy*
 - 📦 **Auxiliar de Almacén y Logística** · MAVIJU · *2024*
 - 🖥️ **Administración y Soporte Informático** · Cyber Monday · *2024*
 
